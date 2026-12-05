@@ -32,6 +32,10 @@ In the configuration popup you will need the Account ID, and the generated API p
 
 {% include integrations/config_flow.md %}
 
+## Sensors
+
+The integration creates a temperature sensor for each heater, with both the local and the cloud connection. With the local connection, it shows the temperature measured by the heater's built-in sensor, which is the same value the heater uses to control the room. Unlike the current temperature shown by the climate entity, the sensor is recorded in long-term statistics and can be selected as the temperature sensor of an area.
+
 ## Energy monitoring
 
 When using the cloud integration, the Adax integration provides energy monitoring sensors that track the power consumption of your heaters. These sensors are only available when using the cloud connection, as the local integration does not support energy data.
